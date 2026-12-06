@@ -94,9 +94,9 @@ np.random.seed(39)
 
 
 FILES = (
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4732_k97.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4732_k97_loto_2988.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4732_k97_loto_plus_1744.csv"),
+    Path("/data/loto7_4732_k97.csv"),
+    Path("/data/loto7_4732_k97_loto_2988.csv"),
+    Path("/data/loto7_4732_k97_loto_plus_1744.csv"),
 )
 
 
@@ -927,17 +927,17 @@ Podrška: cele kombinacije iz trening istorije
 loto7_4732_k97.csv
 Validacija: pogodaka 1.275/7 | Brier 1.000303 | 7/7 0/710
 Test: pogodaka 1.228/7 | Brier 1.000249 | 7/7 0/710
-NEXT: 08 16 19 23 29 31 37
+NEXT: 08 x 19 y 29 z 37
 
 loto7_4732_k97_loto_2988.csv
 Validacija: pogodaka 1.248/7 | Brier 1.000480 | 7/7 0/448
 Test: pogodaka 1.254/7 | Brier 1.000396 | 7/7 0/449
-NEXT: 01 06 13 19 29 34 37
+NEXT: 01 x 13 y 29 z 37
 
 loto7_4732_k97_loto_plus_1744.csv
 Validacija: pogodaka 1.310/7 | Brier 1.000823 | 7/7 0/261
 Test: pogodaka 1.279/7 | Brier 1.000678 | 7/7 0/262
-NEXT: 05 13 17 22 26 28 31
+NEXT: 05 x 17 y 26 z 31
 """
 
 
